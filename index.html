@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Food Quality Identifier – AI Food Freshness, Smart Pantry &amp; Expiry Alerts</title>
+    <meta
+      name="description"
+      content="Screen food quality visually with Cloud AI, look up FSSAI &amp; barcode nutrition, track expiry dates in your timezone, and prevent household food waste."
+    />
+    <meta name="theme-color" content="#087F5B" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Food Quality" />
+    <meta name="robots" content="index, follow" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Food Quality Identifier" />
+    <meta property="og:title" content="Food Quality Identifier – Know Your Food. Protect Your Kitchen." />
+    <meta
+      property="og:description"
+      content="Visual food quality screening, GS1/FSSAI barcode &amp; nutrition lookup, smart inventory expiry alerts, and multilingual safety guidance."
+    />
+    <meta property="og:image" content="/pwa-512x512.png" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Food Quality Identifier – Smart Food Quality &amp; Expiry Platform" />
+    <meta
+      name="twitter:description"
+      content="Check food freshness indicators, manage pantry expiry dates, and reduce waste across desktop and installable mobile PWA."
+    />
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=IBM+Plex+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Food Quality Identifier",
+        "applicationCategory": "LifestyleApplication",
+        "operatingSystem": "All",
+        "inLanguage": ["en", "hi", "gu", "es", "fr", "ar"],
+        "description": "Cloud AI visual food quality screening, barcode nutrition and FSSAI lookup, smart food inventory, and timezone-aware expiry reminders.",
+        "featureList": [
+          "Cloud AI visual food freshness and surface defect screening",
+          "GS1 & FSSAI barcode product lookup with offline IndexedDB cache",
+          "Timezone-aware smart pantry expiry calendar and deduplicated alerts",
+          "Installable Progressive Web App with offline fallback and push support"
+        ],
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+  </head>
+  <body class="bg-[#F8FAFC] dark:bg-[#101828] text-[#1F2937] dark:text-slate-100 antialiased selection:bg-[#087F5B]/20 selection:text-[#087F5B] dark:selection:bg-[#22C55E]/25 dark:selection:text-[#BEF264]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

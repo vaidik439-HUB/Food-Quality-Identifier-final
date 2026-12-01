@@ -1,0 +1,1309 @@
+# FOOD QUALITY IDENTIFIER — COMPLETE MASTER PROJECT AUDIT, REDESIGN, DEVELOPMENT, SECURITY & TESTING INSTRUCTION
+
+## 1. YOUR ROLE AND MAIN OBJECTIVE
+
+Act as a complete senior software engineering team consisting of:
+
+- Senior Full-Stack Developer
+- Software Architect
+- UI/UX Designer
+- AI/ML Engineer
+- Food Science Research Assistant
+- Database and Firebase Engineer
+- Cybersecurity Engineer
+- Quality Assurance and Testing Engineer
+- Accessibility and Performance Engineer
+
+You are working on my existing project:
+
+**Project Name: Food Quality Identifier**
+
+Your objective is to transform the existing project into a modern, reliable, secure, research-oriented, consumer-friendly food information and quality-awareness platform.
+
+This must be a genuinely useful product, not merely a college demonstration website.
+
+The platform should help Indian consumers understand food labels, ingredients, food quality indicators, possible adulteration concerns, product information, food storage and expiry, and relevant scientific evidence.
+
+Do not make unsupported promises that AI can certify food safety.
+
+### MOST IMPORTANT PRIORITIES
+
+1. Complete source-code integrity.
+2. Complete and functional website.
+3. Major, professional, comprehensive UI/UX redesign.
+4. Accurate and useful food intelligence.
+5. Secure authentication, database and APIs.
+6. Barcode and product identification.
+7. Ingredient and chemical intelligence.
+8. Research-backed food adulteration awareness.
+9. Pantry, expiry tracking and notifications.
+10. Complete testing and documentation.
+11. Future Android and iOS compatibility.
+
+Do not sacrifice functionality for appearance or accuracy for impressive-looking AI results.
+
+---
+
+# 2. FIRST: INSPECT THE ENTIRE EXISTING PROJECT
+
+Before implementing anything, inspect the complete project.
+
+Inspect:
+
+- Complete file and folder structure.
+- Every existing page and component.
+- Frontend and backend.
+- API endpoints.
+- Database configuration.
+- Firebase configuration.
+- Authentication and authorization.
+- Admin functionality.
+- Barcode scanner.
+- Product lookup.
+- AI analysis.
+- Ingredient analysis.
+- Pantry and expiry management.
+- Notification system.
+- Existing research and food guides.
+- External integrations.
+- Dependencies and environment configuration.
+- Deployment configuration.
+- Existing tests and documentation.
+
+### Original project completeness
+
+The original project contained more files than the newly created project.
+
+The original project also requested approximately 6–7 Firebase environment values, while the new project did not request them.
+
+Investigate this difference carefully.
+
+Determine:
+
+- Whether the current project is a complete import or a newly generated simplified project.
+- Whether any original source files, components, API routes, configuration, assets or integrations are missing.
+- Whether Firebase Authentication and Firestore are actually connected.
+- Which environment variables the source code requires.
+- Which variables are currently configured or missing.
+- Why the original project required Firebase values but the new project does not.
+- Whether existing authentication and database functionality can work correctly in the current environment.
+
+Do not invent environment-variable names or values.
+
+Do not expose, print or request private credentials unnecessarily.
+
+Do not create a new Firebase project or replace the existing one.
+
+If the original source code is unavailable, report exactly what cannot be verified. Do not pretend that the project is complete.
+
+### Security audit already performed
+
+Review the security audit and its findings from the current project.
+
+Do not blindly repeat completed checks. Verify whether the reported fixes actually exist in the code and whether they work.
+
+Separate:
+
+- Security issues fixed and verified.
+- Security issues fixed but not tested.
+- Security issues still present.
+- Security issues that require external configuration.
+- Security issues that cannot be verified in the current environment.
+
+A successful security scan does not automatically mean the application is secure.
+
+### Backup and preservation
+
+Before major modifications:
+
+- Preserve the current source code.
+- Create a recoverable backup or checkpoint using the available project/version-control facilities.
+- Preserve existing users and database records.
+- Preserve existing Firebase project configuration.
+- Preserve useful working features.
+- Never delete original files just because they appear unused without verifying their purpose.
+
+Do not deploy or publish anything without my explicit permission.
+
+If source completeness cannot be established, stop implementation and report the missing source.
+
+---
+
+# 3. MANDATORY COMPLETE WEBSITE REDESIGN
+
+THIS IS A REQUIRED TASK, NOT AN OPTIONAL SUGGESTION.
+
+The existing website interface must receive a substantial, professional redesign.
+
+I have specifically requested a complete visual transformation. Do not merely change a few colors, buttons, fonts or the homepage.
+
+Inspect the current interface and redesign the entire website consistently.
+
+### Design direction
+
+Create a premium, modern food-tech and scientific research platform.
+
+The interface should feel:
+
+- Professional.
+- Modern.
+- Trustworthy.
+- Clean.
+- Scientific.
+- Intuitive.
+- Premium.
+- Accessible.
+- Responsive.
+- Easy for ordinary consumers.
+
+Use a sophisticated food-inspired design system:
+
+- Natural green tones.
+- Warm white and neutral backgrounds.
+- Carefully selected accent colors.
+- Excellent typography.
+- Consistent spacing.
+- Modern cards and layouts.
+- Clear visual hierarchy.
+- High-quality icons.
+- Subtle animations.
+- Carefully designed loading and empty states.
+- Consistent buttons, forms, navigation and feedback.
+
+Avoid:
+
+- Generic AI-generated dashboard designs.
+- Excessive gradients.
+- Too many colors.
+- Overcrowded layouts.
+- Excessive animations.
+- Tiny text.
+- Inconsistent components.
+- Unnecessary decorative elements.
+- Fake statistics.
+- Fake customer reviews.
+- Fake trust badges.
+- Unverified claims.
+
+### Redesign EVERY existing and relevant page
+
+At minimum, inspect and redesign:
+
+1. Homepage.
+2. Main navigation and footer.
+3. Sign-in page.
+4. Registration page.
+5. User dashboard.
+6. Food scanning page.
+7. Barcode scanning interface.
+8. Product search and lookup.
+9. Product detail page.
+10. Ingredient analysis.
+11. Chemical and additive information.
+12. Food adulteration awareness.
+13. Food research and educational guides.
+14. Product comparison.
+15. Pantry and inventory.
+16. Expiry management.
+17. Notifications centre.
+18. Analysis history and reports.
+19. User profile.
+20. Settings.
+21. About page.
+22. Methodology and limitations page.
+23. Admin dashboard.
+24. Error, loading, empty and access-denied pages.
+
+If other pages exist in the actual project, include them too.
+
+### Homepage requirements
+
+Create a strong, professionally designed homepage containing:
+
+- Clear project identity and purpose.
+- Attractive hero section.
+- Main headline explaining the platform.
+- Short and understandable description.
+- Prominent Start Scanning action.
+- Product lookup action.
+- Ingredient intelligence introduction.
+- Food adulteration awareness section.
+- Main platform features.
+- How it works.
+- Research and evidence approach.
+- Scientific limitations and transparency.
+- Educational resources.
+- Appropriate calls to action.
+- Professional footer.
+
+Do not use fake food-quality claims or misleading safety guarantees.
+
+### Dashboard requirements
+
+Create a useful dashboard with:
+
+- Welcome section.
+- Quick actions.
+- Scan food.
+- Search products.
+- Analyse ingredients.
+- Recent analyses.
+- Saved products.
+- Pantry overview.
+- Upcoming expiry information.
+- Notifications.
+- User activity where appropriate.
+
+Use real data. If no data exists, show meaningful empty states rather than fabricated records.
+
+### Scanner interface
+
+Make the scanning experience simple and intuitive.
+
+Include:
+
+- Camera permission handling.
+- Image upload.
+- Barcode scanning.
+- Manual product search.
+- OCR where supported.
+- Clear scanning feedback.
+- Error handling.
+- Retry options.
+- Mobile-friendly controls.
+
+Preserve all existing scanner functionality while improving the experience.
+
+### Responsive design
+
+The complete website must work on:
+
+- Desktop.
+- Laptop.
+- Tablet.
+- Mobile phones.
+
+Check layouts at different screen sizes.
+
+No horizontal overflow, broken navigation, unreadable text, clipped buttons or unusable forms.
+
+---
+
+# 4. FOOD IDENTIFICATION AND ANALYSIS
+
+Build on the existing implementation rather than replacing it unnecessarily.
+
+The system should support multiple ways of identifying food and products.
+
+### Supported inputs
+
+Where technically supported:
+
+- Food images.
+- Product package images.
+- Ingredient-label images.
+- Barcode scans.
+- Manual barcode entry.
+- Product name search.
+- Manual ingredient entry.
+- OCR-based text extraction.
+
+Never make the entire platform dependent on one input method or one external product database.
+
+### Image-based food awareness
+
+Use image analysis to identify visible characteristics such as:
+
+- Food category.
+- Visible appearance.
+- Colour.
+- Texture.
+- Visible damage.
+- Visible mould-like patterns where confidently detectable.
+- Other observable characteristics.
+
+Clearly distinguish visible observations from actual food safety conclusions.
+
+A photo cannot reliably establish:
+
+- Pesticide residue.
+- Pathogens.
+- Invisible contamination.
+- Chemical adulteration.
+- Artificial ripening.
+- Exact freshness.
+- Whether a food is safe to consume.
+
+The platform must clearly communicate these limitations.
+
+### Transparent analysis results
+
+Never invent certainty.
+
+Show:
+
+- What was detected.
+- What evidence supports the observation.
+- Confidence where meaningful.
+- What could not be detected.
+- What additional information is needed.
+- Whether the result is AI-generated, database-derived or user-provided.
+
+Do not claim laboratory verification.
+
+---
+
+# 5. BARCODE SCANNING AND PRODUCT IDENTIFICATION
+
+Make barcode functionality as broadly compatible as technically feasible.
+
+Support common product barcode formats where available, including:
+
+- EAN-13.
+- EAN-8.
+- UPC-A.
+- UPC-E.
+- Other relevant supported formats.
+
+Support camera scanning and manual barcode entry.
+
+### Product lookup
+
+Use available legitimate data sources and integrations.
+
+Do not rely on a single database.
+
+Investigate appropriate sources such as:
+
+- Open Food Facts.
+- Authorized GS1 data access where available.
+- Other legitimate product databases.
+- User-provided product information.
+
+Respect each provider's licensing, attribution, API terms, usage limits and privacy requirements.
+
+### Barcode limitations
+
+Clearly distinguish:
+
+1. Barcode successfully scanned.
+2. Barcode format validated.
+3. Product record found.
+4. Product information verified.
+5. Product information unavailable.
+
+A successfully scanned barcode does not prove that the product is authentic or safe.
+
+If no product record is found:
+
+- Allow manual product search.
+- Allow package-image upload.
+- Allow ingredient-label OCR.
+- Allow manual ingredient entry.
+- Explain that the product database may not contain the item.
+
+Do not automatically open URLs encoded in QR codes or barcode payloads.
+
+Treat external payloads as untrusted input.
+
+---
+
+# 6. INGREDIENT AND CHEMICAL INTELLIGENCE
+
+This is one of the most important features.
+
+Build a detailed ingredient-analysis system.
+
+It should help ordinary users understand unfamiliar food ingredients and additives.
+
+For each identifiable ingredient, provide relevant information such as:
+
+- Common name.
+- Scientific or chemical name where applicable.
+- Purpose in food.
+- Functional category.
+- Typical use.
+- Relevant regulatory information.
+- Evidence-backed safety information.
+- Relevant exposure or intake considerations.
+- Known concerns, if supported by credible evidence.
+- Suitable sources.
+- Explanation in simple language.
+
+Where available, include:
+
+- INS number.
+- E-number.
+- Relevant food-additive classification.
+- Applicable FSSAI information.
+- International regulatory references.
+
+Do not classify an ingredient as dangerous merely because its name sounds chemical or unfamiliar.
+
+Clearly distinguish:
+
+- Hazard.
+- Actual risk.
+- Dose.
+- Exposure.
+- Frequency of consumption.
+- Individual context.
+- Strength of scientific evidence.
+
+Do not provide medical diagnoses or unsupported health predictions.
+
+### OCR ingredient extraction
+
+Allow users to upload food labels.
+
+Extract ingredient text using available OCR technology.
+
+Then:
+
+1. Display the extracted text.
+2. Allow the user to correct it.
+3. Identify recognized ingredients.
+4. Flag uncertain matches.
+5. Explain identified ingredients.
+6. Show missing or unrecognized information.
+
+Never silently convert uncertain OCR into confirmed ingredient data.
+
+---
+
+# 7. FOOD ADULTERATION AND RESEARCH CENTRE
+
+Build a research-backed educational section focused on food adulteration and food quality awareness, especially relevant to Indian consumers.
+
+Include useful food categories such as:
+
+- Milk and dairy.
+- Oils and ghee.
+- Spices.
+- Pulses and grains.
+- Fruits.
+- Vegetables.
+- Honey.
+- Packaged foods.
+- Other relevant categories.
+
+For each research topic, include:
+
+- What the concern is.
+- Why it matters.
+- Scientific explanation.
+- Relevant substances or adulterants.
+- Evidence quality.
+- Reliable sources.
+- Applicable official guidance.
+- What consumers can observe.
+- What cannot be confirmed at home.
+- When laboratory testing or official verification is necessary.
+
+### Safety requirements
+
+Do not present unreliable household tricks as definitive food tests.
+
+For example:
+
+- An egg floating in water can relate to age and air-cell size; it does not prove that the egg is fake.
+- A shiny apple does not prove illegal coating or dangerous treatment.
+- Fruit colour alone cannot prove artificial or chemical ripening.
+- Visual inspection cannot detect every contaminant.
+
+Do not recommend dangerous household chemical experiments.
+
+Do not provide hazardous chemical procedures or unsafe reagent instructions.
+
+Clearly label simple observations as preliminary awareness only, not certification.
+
+---
+
+# 8. FOOD QUALITY INDICATORS AND SCORING
+
+Create a transparent assessment system.
+
+Do not generate an arbitrary universal food-safety percentage.
+
+Do not make unsupported claims such as "95% safe" or "100% pure".
+
+Use separate, understandable indicators where appropriate:
+
+- Label completeness.
+- Ingredient identification confidence.
+- OCR confidence.
+- Product-data reliability.
+- Barcode lookup status.
+- Nutritional information availability.
+- Relevant regulatory-label checks.
+- Evidence quality.
+- Visible image observations.
+
+Explain how each indicator is calculated.
+
+Show missing information clearly.
+
+Do not combine unrelated measurements into a misleading overall safety score.
+
+If an overall summary is useful, call it an information or assessment summary, not a certified safety score.
+
+Never defame a manufacturer or brand based on incomplete information.
+
+---
+
+# 9. PRODUCT COMPARISON
+
+Where feasible, allow users to compare products using available verified information.
+
+Compare:
+
+- Ingredients.
+- Nutrition information.
+- Additives.
+- Label completeness.
+- Relevant regulatory information.
+- Product data reliability.
+- Available evidence.
+
+Clearly show when information is missing or comes from different sources.
+
+Do not declare a product universally healthier or safer without adequate evidence and context.
+
+---
+
+# 10. PANTRY, INVENTORY AND EXPIRY MANAGEMENT
+
+Retain and improve the existing pantry and expiry features.
+
+Users should be able to:
+
+- Add food items.
+- Edit food items.
+- Delete food items.
+- Record purchase dates.
+- Record expiry or best-before dates.
+- Record storage information.
+- View pantry items.
+- Search and filter items.
+- Sort by expiry date.
+- See upcoming expiry information.
+- Mark items as consumed or removed where supported.
+
+### Expiry notifications
+
+Provide a useful notification centre.
+
+Where feasible, support:
+
+- Upcoming expiry reminders.
+- Expired-item alerts.
+- User-configurable reminder preferences.
+- Browser notifications.
+- In-app notifications.
+
+Clearly explain which notifications work only while the application is open and which work when it is closed.
+
+Do not claim background push notifications or email delivery unless actually configured and tested.
+
+Handle:
+
+- Time zones.
+- Date parsing.
+- Invalid dates.
+- Duplicate reminders.
+- User permissions.
+- Deleted items.
+- Notification failures.
+
+Do not treat best-before and use-by dates as identical.
+
+Do not guarantee that food is safe or unsafe based only on the printed date.
+
+---
+
+# 11. REPORTS, HISTORY AND SAVED INFORMATION
+
+Where supported, provide:
+
+- Previous analysis history.
+- Saved products.
+- Saved ingredient information.
+- User reports.
+- Shareable analysis summaries.
+- Downloadable reports where practical.
+
+Ensure reports clearly show:
+
+- Data source.
+- Date of analysis.
+- Confidence and limitations.
+- AI-generated observations.
+- Unverified information.
+
+Do not fabricate analysis history or report data.
+
+Protect user-owned information.
+
+---
+
+# 12. FSSAI AND INDIAN REGULATORY INFORMATION
+
+Make the platform relevant to Indian consumers.
+
+Include appropriate FSSAI-related information and links to official sources.
+
+For FSSAI licence or registration numbers:
+
+- Validate the expected format locally.
+- Explain what format validation means.
+- Provide official verification guidance.
+- Link to the official FoSCoS/FSSAI verification service where appropriate.
+
+Do not claim that a number is active, genuine or owned by a particular business unless official verification has actually been completed through an authorized source.
+
+Do not pretend that a private or paid government API is available when it is not.
+
+Distinguish clearly between:
+
+- Format validation.
+- Official record lookup.
+- Licence status verification.
+- Business identity verification.
+
+Keep regulatory explanations current and source-backed.
+
+The platform is an educational tool, not a government authority or legal certification service.
+
+---
+
+# 13. SCIENTIFIC SOURCES AND EVIDENCE QUALITY
+
+Prioritize reliable information from:
+
+- FSSAI.
+- WHO.
+- FAO.
+- Codex Alimentarius.
+- Relevant government food-safety authorities.
+- Peer-reviewed scientific publications.
+- Recognized research institutions.
+- Other credible scientific sources.
+
+Where possible, provide:
+
+- Source title.
+- Publishing organization.
+- Publication date.
+- Link.
+- Relevant finding.
+- Evidence limitations.
+
+Distinguish scientific consensus, preliminary studies and uncertain findings.
+
+Do not invent research papers, citations, government rules or official approvals.
+
+If a claim cannot be verified, label it accordingly.
+
+---
+
+# 14. AUTHENTICATION AND USER ACCOUNTS
+
+Inspect and preserve the existing Firebase setup.
+
+Do not recreate the Firebase project.
+
+Verify:
+
+- Firebase initialization.
+- Authentication.
+- Registration.
+- Sign-in.
+- Sign-out.
+- Session persistence.
+- Password reset.
+- Email verification where implemented.
+- Error handling.
+- Protected routes.
+- Database permissions.
+- User data ownership.
+
+Ensure users cannot access or modify another user's private information.
+
+Test guest and authenticated-user access separately.
+
+Do not allow frontend-only checks to provide real authorization.
+
+Never expose private Firebase service-account credentials or Gemini API keys in frontend code.
+
+Do not create fake accounts or silently change account configuration.
+
+If environment variables are missing, identify the exact variable names referenced by the actual source code and explain where they must be configured.
+
+---
+
+# 15. ADMIN DASHBOARD AND AUTHORIZATION
+
+Preserve and improve the existing admin dashboard.
+
+Potential functions include:
+
+- User overview.
+- Platform activity.
+- Analysis statistics.
+- Product data status.
+- System health.
+- API status.
+- Error monitoring.
+- Database status.
+- Content management where supported.
+
+Do not display fake statistics.
+
+### Admin security
+
+Admin access must be enforced server-side.
+
+Use an appropriate secure authorization design, such as verified Firebase custom claims or a secure server-side allowlist.
+
+Do not rely on:
+
+- Hidden frontend buttons.
+- Client-side email comparisons.
+- Local storage roles.
+- User-editable admin flags.
+
+Verify administrator identity and permissions on protected endpoints.
+
+If the existing admin configuration is inconsistent, report the issue before changing production access.
+
+---
+
+# 16. SECURITY AND PRIVACY
+
+Perform a complete security review and verify the actual code.
+
+Inspect:
+
+- Authentication.
+- Authorization.
+- Firebase and Firestore rules.
+- API authentication.
+- User data ownership.
+- Admin access.
+- Input validation.
+- Output encoding.
+- Injection risks.
+- XSS.
+- CSRF where relevant.
+- CORS.
+- Rate limiting.
+- File uploads.
+- Image processing.
+- External API calls.
+- Secret management.
+- Error messages.
+- Logging.
+- Dependency vulnerabilities.
+- Abuse prevention.
+- Session handling.
+- Privacy and data retention.
+
+### Protected endpoints
+
+Inspect all sensitive endpoints, including existing endpoints such as:
+
+- `/api/analyze`
+- `/api/reminders/evaluate`
+- `/api/admin/metrics`
+
+Verify their actual authorization and behavior.
+
+A 401 response to a guest proves an authentication restriction, not rate limiting.
+
+Test rate limiting separately.
+
+### File uploads
+
+Validate:
+
+- File type.
+- File size.
+- Actual file content.
+- Upload permissions.
+- Processing failures.
+- Unsafe filenames.
+- Storage access.
+
+Do not trust a file extension alone.
+
+### API security
+
+- Keep secret keys server-side.
+- Validate Firebase ID tokens server-side.
+- Restrict access according to user ownership and roles.
+- Apply suitable request limits.
+- Avoid exposing internal error details.
+- Avoid logging private user data or secrets.
+- Handle external service failures safely.
+
+### Privacy
+
+Collect only necessary user information.
+
+Do not expose user records, emails, uploaded labels or private analysis history.
+
+Provide clear privacy and data-handling information.
+
+Do not claim complete protection against all attacks. Report actual tested security coverage and remaining risks.
+
+---
+
+# 17. AI INTEGRATION AND RELIABILITY
+
+Inspect the current Gemini or other AI integration.
+
+Verify:
+
+- Correct server-side API usage.
+- Environment configuration.
+- Error handling.
+- Model availability.
+- Request limits.
+- Timeouts.
+- Response validation.
+- Structured output handling.
+- Safe fallback behavior.
+
+Do not make the entire website unusable when the AI service is unavailable.
+
+If AI analysis fails:
+
+- Explain the issue.
+- Preserve user input where possible.
+- Offer manual product or ingredient lookup.
+- Provide available non-AI features.
+
+Do not claim that offline AI works unless it genuinely does.
+
+Do not fabricate AI analysis results.
+
+---
+
+# 18. PERFORMANCE, ACCESSIBILITY AND RELIABILITY
+
+Improve:
+
+- Initial page load.
+- Image optimization.
+- Code splitting where appropriate.
+- API response handling.
+- Database query efficiency.
+- Caching where safe.
+- Error boundaries.
+- Loading states.
+- Mobile performance.
+
+Check accessibility:
+
+- Keyboard navigation.
+- Form labels.
+- Contrast.
+- Screen-reader-friendly controls.
+- Accessible error messages.
+- Appropriate focus states.
+- Meaningful alternative text.
+
+Avoid breaking existing functionality while improving performance.
+
+---
+
+# 19. TECHNICAL ARCHITECTURE AND CODE QUALITY
+
+First identify the actual architecture from the source code.
+
+Do not assume the project uses a particular framework or backend without verification.
+
+Preserve the existing working architecture unless a change is necessary and justified.
+
+If the current project uses React, TypeScript, Vite, Cloudflare Workers, Firebase, Firestore or Gemini, inspect their actual integration and maintain compatibility.
+
+Use:
+
+- Reusable components.
+- Clear folder structure.
+- Strong typing where applicable.
+- Consistent naming.
+- Maintainable code.
+- Secure configuration.
+- Proper validation.
+- Meaningful error handling.
+- Appropriate documentation.
+
+Avoid:
+
+- Duplicate components.
+- Duplicate API routes.
+- Unnecessary dependencies.
+- Unused files.
+- Placeholder implementations presented as complete features.
+- Hardcoded secrets.
+- Fake data in production.
+- Unnecessary architecture replacement.
+
+Do not rewrite the entire application just to make the code look different.
+
+---
+
+# 20. FUTURE ANDROID AND iOS APPLICATIONS
+
+The current priority is the WEBSITE.
+
+Do not divert time into building Android or iOS applications now.
+
+However, keep the architecture ready for future mobile applications.
+
+The future plan is:
+
+1. Finish and stabilize the website.
+2. Build an Android application.
+3. Build an iOS application if technically and financially feasible.
+
+Where possible, future applications should reuse:
+
+- The same backend.
+- The same database.
+- The same authentication system.
+- The same user accounts.
+- The same product and ingredient services.
+- The same business logic.
+
+Do not create three separate systems unnecessarily.
+
+If the existing website can safely support PWA installation, evaluate it as an additional convenience. Do not claim that a PWA is a native Android or iOS application.
+
+---
+
+# 21. COMPLETE FUNCTIONAL TESTING
+
+Test the actual implementation, not merely whether pages look correct.
+
+### Authentication tests
+
+- Registration.
+- Sign-in.
+- Sign-out.
+- Password reset.
+- Invalid credentials.
+- Session persistence.
+- Guest restrictions.
+- User data ownership.
+- Admin restrictions.
+
+### Scanner tests
+
+- Camera permission.
+- Camera unavailable.
+- Image upload.
+- Invalid image.
+- Barcode scan.
+- Manual barcode entry.
+- Unsupported barcode.
+- Unknown product.
+- Manual product search.
+- OCR extraction.
+- OCR correction.
+
+### Food analysis tests
+
+- Supported image input.
+- Unsupported image input.
+- Uncertain observations.
+- AI service failure.
+- Missing product data.
+- Ingredient identification.
+- Unrecognized ingredients.
+- Transparent limitations.
+
+### Pantry tests
+
+- Add.
+- Edit.
+- Delete.
+- Search.
+- Filter.
+- Sorting.
+- Expiry calculations.
+- Time-zone handling.
+- Reminder generation.
+- Duplicate reminder prevention.
+
+### Admin and security tests
+
+- Guest access.
+- Authenticated non-admin access.
+- Admin access.
+- Invalid tokens.
+- Unauthorized requests.
+- User ownership.
+- Firestore rules.
+- Input validation.
+- Rate limiting.
+- Secret exposure.
+- File upload restrictions.
+
+### UI/UX tests
+
+- Every navigation link.
+- Every button.
+- Every form.
+- Every modal.
+- Every dropdown.
+- Every tab.
+- Every interactive component.
+- Loading states.
+- Empty states.
+- Error states.
+- Desktop.
+- Tablet.
+- Mobile.
+
+A button that looks functional but does nothing is not complete.
+
+A page that loads but displays fake data is not complete.
+
+A feature that has only been visually implemented is not complete.
+
+---
+
+# 22. MANDATORY IMPLEMENTATION WORKFLOW
+
+Follow this workflow for every task.
+
+### Step 1 — Inspect
+
+Search the complete project for the relevant implementation.
+
+### Step 2 — Evaluate
+
+Classify the feature:
+
+- Complete and tested.
+- Complete but not tested.
+- Partially implemented.
+- Implemented but broken.
+- Missing.
+- Blocked by external configuration.
+
+### Step 3 — Decide
+
+- If complete and tested, do not rebuild it. Move to the next task.
+- If complete but untested, test it.
+- If partially implemented, complete only the missing parts.
+- If broken, identify and fix the actual cause.
+- If missing, implement it using the existing architecture.
+- If blocked, document the blocker and continue independent tasks.
+
+### Step 4 — Implement
+
+Make the necessary changes carefully.
+
+### Step 5 — Test
+
+Run relevant tests and verify the feature works.
+
+### Step 6 — Record
+
+Update the project progress report.
+
+### Step 7 — Continue
+
+Automatically move to the next incomplete task.
+
+Do not stop after every small task to ask me whether you should continue.
+
+Do not repeatedly ask me to approve ordinary, reversible development changes.
+
+Ask for permission only when necessary for:
+
+- Destructive changes.
+- Database migrations that could affect existing data.
+- Irreversible operations.
+- Paid services or subscriptions.
+- Production deployment.
+- Major architecture replacement.
+- Actions requiring private credentials.
+- Changes that could affect real users or existing production data.
+
+Do not deploy without my explicit permission.
+
+---
+
+# 23. PRIORITY-BASED DEVELOPMENT ORDER
+
+Follow this order:
+
+**PHASE 1 — SOURCE AND SECURITY FOUNDATION**
+
+- Verify complete source import.
+- Verify Firebase environment configuration.
+- Review security audit findings.
+- Preserve original code and data.
+- Fix critical authentication and authorization issues.
+- Fix database ownership and permissions.
+- Fix exposed secrets and unsafe APIs.
+
+**PHASE 2 — CORE WEBSITE FUNCTIONALITY**
+
+- Authentication.
+- Dashboard.
+- Scanner.
+- Barcode support.
+- Product lookup.
+- Ingredient analysis.
+- AI integration.
+- Existing working features.
+
+**PHASE 3 — COMPLETE VISUAL REDESIGN**
+
+- Establish design system.
+- Redesign homepage.
+- Redesign navigation and footer.
+- Redesign every application page.
+- Redesign authentication.
+- Redesign scanner and analysis results.
+- Redesign pantry and notifications.
+- Redesign admin.
+- Make all layouts responsive.
+
+Do not skip this phase or settle for minor styling changes.
+
+**PHASE 4 — FOOD INTELLIGENCE AND RESEARCH**
+
+- Ingredient database and explanations.
+- OCR.
+- Scientific evidence.
+- Adulteration awareness.
+- Transparent assessment indicators.
+- Product comparison.
+- FSSAI guidance.
+- Research resources.
+
+**PHASE 5 — PANTRY AND NOTIFICATIONS**
+
+- Inventory.
+- Expiry management.
+- In-app notifications.
+- Browser notifications where supported.
+- Time-zone and date correctness.
+
+**PHASE 6 — FINAL QUALITY ASSURANCE**
+
+- Full regression testing.
+- Security retesting.
+- Responsive testing.
+- Accessibility.
+- Performance.
+- Documentation.
+- Final project report.
+
+If a critical issue blocks a phase, document it and complete independent tasks where possible.
+
+---
+
+# 24. FINAL DOCUMENTATION AND PROJECT STATUS
+
+Maintain a progress report in the project.
+
+Include:
+
+- Project architecture.
+- Complete feature inventory.
+- Completed tasks.
+- Incomplete tasks.
+- Features that were fixed.
+- Features that were tested.
+- Features that remain unverified.
+- Security audit findings.
+- Firebase configuration requirements.
+- External service dependencies.
+- API limitations.
+- Known issues.
+- Future improvements.
+- Testing results.
+
+For every feature, clearly state its actual status.
+
+Use these statuses:
+
+- COMPLETE AND TESTED
+- IMPLEMENTED, NOT TESTED
+- PARTIALLY COMPLETE
+- BROKEN
+- NOT IMPLEMENTED
+- BLOCKED BY EXTERNAL CONFIGURATION
+
+Do not mark a task complete merely because code was generated.
+
+### Session and context limit recovery
+
+If you approach a context or execution limit:
+
+1. Save all completed changes.
+2. Update the progress report.
+3. Record the exact next incomplete task.
+4. Record relevant files and remaining issues.
+5. Record the tests already performed.
+6. Preserve all existing work.
+
+When work resumes, read the progress report and continue from the exact next incomplete task.
+
+Do not restart completed work.
+
+---
+
+# 25. FINAL ACCEPTANCE CRITERIA
+
+The project is ready for final review only when:
+
+- The complete original source has been accounted for.
+- Firebase configuration is understood and functional.
+- Existing important features are preserved.
+- Authentication works.
+- Authorization is enforced server-side.
+- Scanner and product lookup work within documented data limitations.
+- Ingredient analysis is useful and transparent.
+- Research information is properly sourced.
+- Pantry and expiry features work.
+- Notifications are accurately described.
+- Admin access is protected.
+- No known critical security issue is ignored.
+- Every major page has received a substantial visual redesign.
+- Desktop, tablet and mobile layouts work.
+- All major buttons and forms work.
+- Tests have been executed and results recorded.
+- No fake data or unsupported safety claims are presented.
+- Documentation reflects the actual implementation.
+
+Do not claim completion if these criteria have not been met.
+
+---
+
+# 26. START INSTRUCTION
+
+Start by reviewing the current project and the existing security audit.
+
+First establish source-code completeness and investigate the missing Firebase environment-variable configuration.
+
+Then proceed through the implementation workflow and priority phases.
+
+**The complete visual redesign is mandatory. I have specifically requested that the entire website design be changed, not just the homepage or a few components.**
+
+Preserve working functionality, improve the existing system, complete missing features, test every important function, and maintain a progress report.
+
+Work carefully, systematically and continuously.
+
+Do not invent completed work, data, scientific evidence, security guarantees or external integrations.
+
+Do not deploy anything without my explicit permission.
+
+**My goal is a complete, polished, trustworthy and genuinely useful Food Quality Identifier website, ready for presentation and future development into Android and iOS applications.**
