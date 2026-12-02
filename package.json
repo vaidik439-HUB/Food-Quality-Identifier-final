@@ -44,5 +44,11 @@
     "tsx": "^4.21.0",
     "typescript": "^7.0.2",
     "vite-plugin-pwa": "^2.0.0"
+  },
+  "resolutions": {
+    "@babel/code-frame": "^7.26.0",
+    "@babel/helper-validator-identifier": "^7.26.0",
+    "@babel/helper-string-parser": "^7.26.0",
+    "@babel/helper-globals": "^7.26.0"
   }
 }
